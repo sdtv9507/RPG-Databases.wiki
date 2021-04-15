@@ -11,3 +11,6 @@
 - usable: An int
 - type: An int, represents "Certain"(0), "Physical"(1) and "Magical"(2)
 - success: An int. Max value is 100.
+- damage_type: An int. Represents damage to HP, mp, recovery or absorb.
+- element: An int. Represents the id of an element defined in System.json
+- fórmula: A String.
