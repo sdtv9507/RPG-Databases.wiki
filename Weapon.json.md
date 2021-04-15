@@ -1,0 +1,1 @@
+![Database-Weapon](https://raw.githubusercontent.com/sdtv9507/RPG-Databases/main/screenshots/weapon.png)
